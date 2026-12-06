@@ -11,7 +11,7 @@ Entry for the make.fun bounty [Sum up 6 December's world news in one image](http
 `main.py` (Python 3 + Pillow, no network) draws a portrait "Sunday night
 edition" news poster — **THE DAY IN ONE IMAGE** — dated **Sunday,
 6 December 2026**, and writes it to `/output/entry.png` (768×1024 PNG,
-about 83 KB, well under the 1 MiB limit). The run is deterministic: same
+about 101 KB, well under the 1 MiB limit). The run is deterministic: same
 code and bundled fonts, same bytes every time. If Pillow is unavailable
 it falls back to copying `front-page.png`, the exact image the program
 produces.
